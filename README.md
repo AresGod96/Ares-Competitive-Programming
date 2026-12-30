@@ -1,34 +1,16 @@
-# Problem Solving Resources :computer:
+# Ares Competitive Programming :computer:
 
-## Overview
-:trophy: A collection of algorithm libraries and problem solution, consisting of my code and snippets during our training for competitive programming. Problems mainly come from online judges and problem-solving contests such as
-- [**ACM International Collegiate Programming Contest (ICPC)**](https://icpcarchive.ecs.baylor.edu/)
-- [**Codeforces**](https://codeforces.com)
-- [**VNOJ**](https://oj.vnoi.info/)
-- [**Baekjoon OJ**](https://acmicpc.net)
-- [**SPhere Online Judge**](https://spoj.com)
-- [**Kattis**](https://open.kattis.com)
-- [**HackerRank**](https://hackerrank.com)
-- [**CodeChef**](https://codechef.com)
+My C++ solutions to competitive programming problems, with written editorials for many of them and a small library of reusable algorithms.
 
-There are also problems from other competitions such as [**Google Code Jam**](https://codingcompetitions.withgoogle.com/codejam), [**Facebook Hacker Cup**](https://www.facebook.com/hackercup), etc..
+**Profiles:** Codeforces [**RaidenEi**](https://codeforces.com/profile/RaidenEi) · BOJ [**aresgod**](https://www.acmicpc.net/user/aresgod) · solved.ac [**aresgod**](https://solved.ac/profile/aresgod)
 
-My CP profile
-- Codeforces Handle: [**RaidenEi**](https://codeforces.com/profile/RaidenEi)
-- BOJ Handle: [**aresgod**](https://www.acmicpc.net/user/aresgod)
-- solved.ac Handle: [**aresgod**](https://solved.ac/profile/aresgod)
+**Jump to:** [Statistics](#statistics) · [Latest problems](#latest-problems-sparkles) · [Repository layout](#repository-layout) · [Algorithm library](#algorithm-library) · [Editorials](#editorials-books) · [Running a solution](#running-a-solution)
 
 ## Statistics
 
 > :bar_chart: **159 solved problems** across 10 sources. Difficulty tiers cover the **32 problems** rated on the [solved.ac](https://solved.ac) scale (mostly BOJ, ICPC, and olympiad problems).
->
-> Charts are generated from the repo by [`scripts/gen-stats.mjs`](./scripts/gen-stats.mjs) — run `node scripts/gen-stats.mjs` to refresh them after adding solutions.
-
-### Problems by source
 
 <img src="./assets/stats-sources.svg" alt="Problems by source" width="720">
-
-### Problems by difficulty tier
 
 <img src="./assets/stats-tiers.svg" alt="Problems by solved.ac difficulty tier" width="720">
 
@@ -46,21 +28,60 @@ The 5 most recently added or updated problems (auto-generated):
 | 2026-06-24 | [A](./codeforces/Round%20544%20Div3/A) | <img src="./boj-icon/0.svg" alt="Unrated" width="16" height="16"> Unrated | — |
 <!-- latest:end -->
 
-## Highlights
+## Repository layout
 
-For most problems, I will rate their difficulty from **Bronze V** <img src="./boj-icon/bronze5.svg" alt="Bronze 5" width="16" height="16"> (easiest) to **Ruby I** <img src="./boj-icon/ruby1.svg" alt="Ruby 1" width="16" height="16"> (hardest) based on [solved.ac](https://solved.ac) rating system.
+| Folder | Contents |
+|---|---|
+| [`boj/`](./boj) | [Baekjoon Online Judge](https://www.acmicpc.net) |
+| [`codeforces/`](./codeforces) | [Codeforces](https://codeforces.com) rounds |
+| [`cses/`](./cses) | [CSES Problem Set](https://cses.fi/problemset/) |
+| [`free-contest/`](./free-contest) | Free Contest |
+| [`gcj/`](./gcj) | Google Code Jam |
+| [`gym/`](./gym) | [Codeforces Gym](https://codeforces.com/gyms) and other team contests |
+| [`icpc/`](./icpc) | [ICPC](https://icpc.global) regionals and nationals |
+| [`olympiads/`](./olympiads) | National olympiads (VOI, USACO, MCO, …) |
+| [`spoj/`](./spoj) | [Sphere Online Judge](https://www.spoj.com) |
+| [`vnoj/`](./vnoj) | [VNOJ](https://oj.vnoi.info) |
+| [`library/`](./library) | Reusable algorithms and data structures |
 
-Additionally, I will do my best to include a brief editorial for each problem and categorize them with relevant tags.
+Naming rules, the solution template, and its macros are documented in [`CONVENTIONS.md`](./CONVENTIONS.md).
+
+## Algorithm library
+
+| Module | What it does |
+|---|---|
+| [Disjoint Set Union](./library/Disjoint%20Set%20-%20Union%20Find) | Union–find with union by rank and path compression |
+| [Hash Function](./library/Hash%20Function) | Polynomial rolling hash |
+| [LCA](./library/lca) | Lowest common ancestor by binary lifting |
+| [Matrix Multiplication](./library/Matrix%20Multiplication) | Fast matrix exponentiation |
+| [Merge Sort Tree](./library/MergeSortTree) | Range-count queries on a segment tree of sorted nodes |
+| [Minimum Spanning Tree](./library/Minimum%20Spanning%20Tree) | Kruskal's algorithm |
+| [Mo's Algorithm](./library/MoAlgorithm) | Offline range queries |
+| [SSSP – Dijkstra](./library/SSSP-Dijkstra) | Single-source shortest paths with a priority queue |
 
 ## Editorials :books:
 
-Many solutions ship with a self-contained **editorial** that lives as a `README.md` next to the solution file. Each editorial follows a consistent template:
+Many solutions come with an editorial: a `README.md` next to the code. Each one has:
 
-- **Header** — judge, problem ID, title, and a [solved.ac](https://solved.ac) difficulty badge.
-- **Links** — direct links to the original problem statement and source judge.
-- **Tags** — the key techniques, linking to the relevant [`library/`](./library) module when one exists.
-- **Solution** — a write-up of *why* the approach works (not just what the code does), with LaTeX math, worked examples, implementation gotchas, and a final **complexity** analysis.
+- **Header:** judge, problem ID, title, and difficulty badge.
+- **Links:** the original problem statement and source judge.
+- **Tags:** the key techniques, linked to the matching [`library/`](./library) module when there is one.
+- **Solution:** *why* the approach works, with worked examples, implementation gotchas, and a complexity analysis.
 
-Selected problems also include a **Vietnamese translation** as `README-vi.md` alongside the English `README.md`.
+Selected editorials also have a Vietnamese translation in `README-vi.md`.
 
-> :pencil: Editorials are generated with the repo's `/write-tutorial` helper, which reads the solution, fills the template, and estimates the difficulty tier against the solved.ac scale.
+Difficulty follows the [solved.ac](https://solved.ac) scale, from **Bronze V** <img src="./boj-icon/bronze5.svg" alt="Bronze 5" width="16" height="16"> (easiest) to **Ruby I** <img src="./boj-icon/ruby1.svg" alt="Ruby 1" width="16" height="16"> (hardest). For problems from other judges, the tier is an estimate.
+
+> :pencil: Editorials are generated with the repo's `/write-tutorial` helper, which reads the solution, fills in the template, and estimates the difficulty tier.
+
+## Running a solution
+
+Every `.cpp` file is self-contained. Most of them read `input.txt` from the current directory when run locally, so run them from the problem's folder:
+
+```bash
+cd spoj/PT07Y
+g++ -std=c++17 -O2 -o PT07Y PT07Y.cpp
+./PT07Y
+```
+
+The charts, problem counts, and latest-problems table are regenerated on every push to `master`. To refresh them locally, run `node scripts/gen-stats.mjs`.
