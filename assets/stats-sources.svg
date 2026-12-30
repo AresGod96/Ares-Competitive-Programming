@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390" role="img">
   <rect x="0.5" y="0.5" width="719" height="389" rx="12" fill="#0d1117" stroke="#30363d"/>
   <text x="24" y="34" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#f0f6fc">Problems by source</text>
-  <text x="24" y="55" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">159 solved problems across 10 sources</text>
+  <text x="24" y="55" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">160 solved problems across 10 sources</text>
   <rect x="116" y="77.0" width="536.0" height="16" rx="4" fill="#21262d"/>
-  <rect x="116" y="77.0" width="489.1" height="16" rx="4" fill="#5b8def"/>
+  <rect x="116" y="77.0" width="495.8" height="16" rx="4" fill="#5b8def"/>
   <text x="106" y="89.0" text-anchor="end" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">Codeforces</text>
-  <text x="613.1" y="89.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0f6fc">73</text>
+  <text x="619.8" y="89.0" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#f0f6fc">74</text>
   <rect x="116" y="107.0" width="536.0" height="16" rx="4" fill="#21262d"/>
   <rect x="116" y="107.0" width="254.6" height="16" rx="4" fill="#ef6f6c"/>
   <text x="106" y="119.0" text-anchor="end" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">BOJ</text>
