@@ -9,7 +9,7 @@
 
 <!-- stats:start -->
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-sources-dark.svg"><img src="./assets/stats-sources-light.svg" width="49%" alt="161 solutions by source: Codeforces 75, BOJ 38, Olympiads 17, VNOJ 13, SPOJ 5, ICPC 4, GCJ 3, Kattis 3, Free Contest 2, CSES 1"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-sources-dark.svg"><img src="./assets/stats-sources-light.svg" width="49%" alt="160 solutions by source: Codeforces 74, BOJ 38, Olympiads 17, VNOJ 13, SPOJ 5, ICPC 4, GCJ 3, Kattis 3, Free Contest 2, CSES 1"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-tiers-dark.svg"><img src="./assets/stats-tiers-light.svg" width="49%" alt="32 rated problems by difficulty: Bronze 3, Silver 6, Gold 8, Platinum 15, Diamond 0, Ruby 0"></picture>
 </p>
 <!-- stats:end -->
@@ -19,11 +19,11 @@
 <!-- latest:start -->
 | Problem | Difficulty | Editorial | Updated |
 |---|---|---|---|
-| [Round 1074 Div4 F](./codeforces/Round%201074%20Div4/F) | <img src="./boj-icon/0.svg" alt="Unrated" width="16" height="16"> Unrated | — | 2026-12-31 |
 | [Round 1138 Div3 B](./codeforces/Round%201138%20Div3/B) | <img src="./boj-icon/0.svg" alt="Unrated" width="16" height="16"> Unrated | — | 2026-12-31 |
 | [VNOJ VOSSEVEN - Bài toán số 7](./vnoj/VOSSEVEN) | <img src="./boj-icon/bronze1.svg" alt="Bronze 1" width="16" height="16"> Bronze 1 | [EN](./vnoj/VOSSEVEN/README.md) · [VI](./vnoj/VOSSEVEN/README-vi.md) | 2026-06-23 |
 | [COLOREC](./olympiads/VOI/2011/COLOREC) | <img src="./boj-icon/gold1.svg" alt="Gold 1" width="16" height="16"> Gold 1 | [EN](./olympiads/VOI/2011/COLOREC/README.md) | 2026-06-20 |
 | [SPOJ PT07Y - Is it a tree](./spoj/PT07Y) | <img src="./boj-icon/bronze1.svg" alt="Bronze 1" width="16" height="16"> Bronze 1 | [EN](./spoj/PT07Y/README.md) | 2026-06-20 |
+| [SPOJ QTREE2 - Query on a tree II](./spoj/qtree2) | <img src="./boj-icon/plat5.svg" alt="Platinum 5" width="16" height="16"> Platinum 5 | [EN](./spoj/qtree2/README.md) | 2026-06-16 |
 <!-- latest:end -->
 
 ### Algorithm library
