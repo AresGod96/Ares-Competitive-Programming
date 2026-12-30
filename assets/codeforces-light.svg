@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 148" width="432" height="148" role="img" aria-labelledby="t">
+<title id="t">Codeforces: RaidenEi, Expert, max rating 1806</title>
+<style>
+.fill{transform-origin:24px 0;animation:grow 1.3s cubic-bezier(.2,.7,.2,1) .3s backwards}
+.mark{animation:pop .4s ease-out 1.4s backwards}
+@keyframes grow{from{transform:scaleX(0)}to{transform:none}}
+@keyframes pop{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.fill,.mark{animation:none}}
+</style>
+<rect x=".5" y=".5" width="431" height="147" rx="12" fill="#f4f6fb" stroke="#d6deec"/>
+<text x="24" y="33" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#55637d">CODEFORCES</text>
+<text x="408" y="33" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#55637d">since 2015</text>
+<rect x="24" y="53" width="10" height="10" rx="2" transform="rotate(45 29 58)" fill="#1a4fd6"/>
+<text x="46" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#1a4fd6" textLength="111" lengthAdjust="spacingAndGlyphs">RaidenEi</text>
+<text x="24" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#33415c">Expert</text>
+<text x="408" y="74" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#0f1a30">1806</text>
+<text x="408" y="91" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#55637d">max rating</text>
+<rect x="24" y="108" width="384" height="6" rx="3" fill="#c3cde0"/>
+<rect class="fill" x="24" y="108" width="263.7" height="6" rx="3" fill="#1a4fd6"/>
+<circle class="mark" cx="287.7" cy="111" r="6" fill="#f4f6fb" stroke="#1a4fd6" stroke-width="2.5"/>
+<text x="24" y="133" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#55637d">1600 Expert</text>
+<text x="408" y="133" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#55637d">Candidate Master 1900</text>
+</svg>

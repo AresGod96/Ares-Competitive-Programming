@@ -1,87 +1,37 @@
-# Ares Competitive Programming :computer:
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg"><img src="./assets/banner-light.svg" width="100%" alt="Competitive Programming: C++ solutions, editorials and reusable algorithms"></picture>
 
-My C++ solutions to competitive programming problems, with written editorials for many of them and a small library of reusable algorithms.
+<p>
+  <a href="https://codeforces.com/profile/RaidenEi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/codeforces-dark.svg"><img src="./assets/codeforces-light.svg" width="49%" alt="Codeforces: RaidenEi, Expert, max rating 1806"></picture></a>
+  <a href="https://solved.ac/profile/aresgod"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/solvedac-dark.svg"><img src="./assets/solvedac-light.svg" width="49%" alt="solved.ac: aresgod, Platinum IV, rating 1818, 391 solved"></picture></a>
+</p>
 
-**Profiles:** Codeforces [**RaidenEi**](https://codeforces.com/profile/RaidenEi) · BOJ [**aresgod**](https://www.acmicpc.net/user/aresgod) · solved.ac [**aresgod**](https://solved.ac/profile/aresgod)
+### Statistics
 
-**Jump to:** [Statistics](#statistics) · [Latest problems](#latest-problems-sparkles) · [Repository layout](#repository-layout) · [Algorithm library](#algorithm-library) · [Editorials](#editorials-books) · [Running a solution](#running-a-solution)
+<!-- stats:start -->
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-sources-dark.svg"><img src="./assets/stats-sources-light.svg" width="49%" alt="161 solutions by source: Codeforces 75, BOJ 38, Olympiads 17, VNOJ 13, SPOJ 5, ICPC 4, GCJ 3, Kattis 3, Free Contest 2, CSES 1"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-tiers-dark.svg"><img src="./assets/stats-tiers-light.svg" width="49%" alt="32 rated problems by difficulty: Bronze 3, Silver 6, Gold 8, Platinum 15, Diamond 0, Ruby 0"></picture>
+</p>
+<!-- stats:end -->
 
-## Statistics
-
-> :bar_chart: **159 solved problems** across 10 sources. Difficulty tiers cover the **32 problems** rated on the [solved.ac](https://solved.ac) scale (mostly BOJ, ICPC, and olympiad problems).
-
-<img src="./assets/stats-sources.svg" alt="Problems by source" width="720">
-
-<img src="./assets/stats-tiers.svg" alt="Problems by solved.ac difficulty tier" width="720">
+### Latest problems
 
 <!-- latest:start -->
-## Latest problems :sparkles:
-
-The 5 most recently added or updated problems (auto-generated):
-
-| Date | Problem | Difficulty | Editorial |
+| Problem | Difficulty | Editorial | Updated |
 |---|---|---|---|
-| 2026-06-24 | [BOJ 3176 - Lubenica](./boj/03176-Lubenica) | <img src="./boj-icon/plat4.svg" alt="Platinum 4" width="16" height="16"> Platinum 4 | [EN](./boj/03176-Lubenica/README.md) |
-| 2026-06-24 | [BOJ 11437 - LCA](./boj/11437-LCA) | <img src="./boj-icon/gold3.svg" alt="Gold 3" width="16" height="16"> Gold 3 | [EN](./boj/11437-LCA/README.md) |
-| 2026-06-24 | [BOJ 11438 - LCA](./boj/11438-LCA%202) | <img src="./boj-icon/plat5.svg" alt="Platinum 5" width="16" height="16"> Platinum 5 | [EN](./boj/11438-LCA%202/README.md) |
-| 2026-06-24 | [20033-Square Not Rectangle](./boj/20033-Square%20Not%20Rectangle) | <img src="./boj-icon/0.svg" alt="Unrated" width="16" height="16"> Unrated | — |
-| 2026-06-24 | [A](./codeforces/Round%20544%20Div3/A) | <img src="./boj-icon/0.svg" alt="Unrated" width="16" height="16"> Unrated | — |
+| [Round 1074 Div4 F](./codeforces/Round%201074%20Div4/F) | <img src="./boj-icon/0.svg" alt="Unrated" width="16" height="16"> Unrated | — | 2026-12-31 |
+| [Round 1138 Div3 B](./codeforces/Round%201138%20Div3/B) | <img src="./boj-icon/0.svg" alt="Unrated" width="16" height="16"> Unrated | — | 2026-12-31 |
+| [VNOJ VOSSEVEN - Bài toán số 7](./vnoj/VOSSEVEN) | <img src="./boj-icon/bronze1.svg" alt="Bronze 1" width="16" height="16"> Bronze 1 | [EN](./vnoj/VOSSEVEN/README.md) · [VI](./vnoj/VOSSEVEN/README-vi.md) | 2026-06-23 |
+| [COLOREC](./olympiads/VOI/2011/COLOREC) | <img src="./boj-icon/gold1.svg" alt="Gold 1" width="16" height="16"> Gold 1 | [EN](./olympiads/VOI/2011/COLOREC/README.md) | 2026-06-20 |
+| [SPOJ PT07Y - Is it a tree](./spoj/PT07Y) | <img src="./boj-icon/bronze1.svg" alt="Bronze 1" width="16" height="16"> Bronze 1 | [EN](./spoj/PT07Y/README.md) | 2026-06-20 |
 <!-- latest:end -->
 
-## Repository layout
+### Algorithm library
 
-| Folder | Contents |
-|---|---|
-| [`boj/`](./boj) | [Baekjoon Online Judge](https://www.acmicpc.net) |
-| [`codeforces/`](./codeforces) | [Codeforces](https://codeforces.com) rounds |
-| [`cses/`](./cses) | [CSES Problem Set](https://cses.fi/problemset/) |
-| [`free-contest/`](./free-contest) | Free Contest |
-| [`gcj/`](./gcj) | Google Code Jam |
-| [`gym/`](./gym) | [Codeforces Gym](https://codeforces.com/gyms) and other team contests |
-| [`icpc/`](./icpc) | [ICPC](https://icpc.global) regionals and nationals |
-| [`olympiads/`](./olympiads) | National olympiads (VOI, USACO, MCO, …) |
-| [`spoj/`](./spoj) | [Sphere Online Judge](https://www.spoj.com) |
-| [`vnoj/`](./vnoj) | [VNOJ](https://oj.vnoi.info) |
-| [`library/`](./library) | Reusable algorithms and data structures |
+[Disjoint Set Union](./library/Disjoint%20Set%20-%20Union%20Find) · [Hashing](./library/Hash%20Function) · [LCA](./library/lca) · [Matrix exponentiation](./library/Matrix%20Multiplication) · [Merge sort tree](./library/MergeSortTree) · [Minimum spanning tree](./library/Minimum%20Spanning%20Tree) · [Mo's algorithm](./library/MoAlgorithm) · [Dijkstra](./library/SSSP-Dijkstra)
 
-Naming rules, the solution template, and its macros are documented in [`CONVENTIONS.md`](./CONVENTIONS.md).
+### Editorials
 
-## Algorithm library
+Many solutions have a `README.md` beside the code explaining why the approach works, sometimes with a Vietnamese version in `README-vi.md`. They are drafted with the repo's `/write-tutorial` helper. Tiers follow [solved.ac](https://solved.ac), and are estimates for problems from other judges.
 
-| Module | What it does |
-|---|---|
-| [Disjoint Set Union](./library/Disjoint%20Set%20-%20Union%20Find) | Union–find with union by rank and path compression |
-| [Hash Function](./library/Hash%20Function) | Polynomial rolling hash |
-| [LCA](./library/lca) | Lowest common ancestor by binary lifting |
-| [Matrix Multiplication](./library/Matrix%20Multiplication) | Fast matrix exponentiation |
-| [Merge Sort Tree](./library/MergeSortTree) | Range-count queries on a segment tree of sorted nodes |
-| [Minimum Spanning Tree](./library/Minimum%20Spanning%20Tree) | Kruskal's algorithm |
-| [Mo's Algorithm](./library/MoAlgorithm) | Offline range queries |
-| [SSSP – Dijkstra](./library/SSSP-Dijkstra) | Single-source shortest paths with a priority queue |
-
-## Editorials :books:
-
-Many solutions come with an editorial: a `README.md` next to the code. Each one has:
-
-- **Header:** judge, problem ID, title, and difficulty badge.
-- **Links:** the original problem statement and source judge.
-- **Tags:** the key techniques, linked to the matching [`library/`](./library) module when there is one.
-- **Solution:** *why* the approach works, with worked examples, implementation gotchas, and a complexity analysis.
-
-Selected editorials also have a Vietnamese translation in `README-vi.md`.
-
-Difficulty follows the [solved.ac](https://solved.ac) scale, from **Bronze V** <img src="./boj-icon/bronze5.svg" alt="Bronze 5" width="16" height="16"> (easiest) to **Ruby I** <img src="./boj-icon/ruby1.svg" alt="Ruby 1" width="16" height="16"> (hardest). For problems from other judges, the tier is an estimate.
-
-> :pencil: Editorials are generated with the repo's `/write-tutorial` helper, which reads the solution, fills in the template, and estimates the difficulty tier.
-
-## Running a solution
-
-Every `.cpp` file is self-contained. Most of them read `input.txt` from the current directory when run locally, so run them from the problem's folder:
-
-```bash
-cd spoj/PT07Y
-g++ -std=c++17 -O2 -o PT07Y PT07Y.cpp
-./PT07Y
-```
-
-The charts, problem counts, and latest-problems table are regenerated on every push to `master`. To refresh them locally, run `node scripts/gen-stats.mjs`.
+Folder layout, naming and the solution template are in [`CONVENTIONS.md`](./CONVENTIONS.md).
