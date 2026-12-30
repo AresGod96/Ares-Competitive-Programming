@@ -6,13 +6,11 @@ const MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberat
 export const THEMES = {
   dark: {
     bg: "#0b1220", edge: "#1e2a45", dot: "#1b2640", ink: "#e8eef9", soft: "#b5c1d8", mute: "#8b9bb8",
-    line: "#2a3858", amber: "#f6b545", blue: "#56c7f5",
-    tiers: { bronze: "#d07a2d", silver: "#7f9dbb", gold: "#f6b545", plat: "#27e2a4", dia: "#29bdfd", ruby: "#ff4d8d" },
+    line: "#2a3858", amber: "#f6b545",
   },
   light: {
     bg: "#f4f6fb", edge: "#d6deec", dot: "#d3dbe9", ink: "#0f1a30", soft: "#33415c", mute: "#55637d",
-    line: "#c3cde0", amber: "#a85f00", blue: "#0a66c2",
-    tiers: { bronze: "#ad5600", silver: "#435f7a", gold: "#c98300", plat: "#0b7f5f", dia: "#0086c4", ruby: "#d6004f" },
+    line: "#c3cde0", amber: "#a85f00",
   },
 };
 
@@ -83,38 +81,4 @@ export function renderBanner(t, stats) {
 ${figures}
 ${renderTree(t)}`;
   return svg(W, H, `Competitive Programming: ${stats.map((s) => `${s.value} ${s.label}`).join(", ")}`, style, body);
-}
-
-const CARD = { w: 432, h: 296, pad: 24, top: 52, bottom: 16, labelW: 98, valueW: 34 };
-
-export function renderBars(t, { heading, note, rows }) {
-  const { w, h, pad, top, bottom, labelW, valueW } = CARD;
-  const rowH = (h - top - bottom) / rows.length;
-  const x = pad + labelW;
-  const track = w - pad - valueW - x;
-  const max = Math.max(...rows.map((r) => r.value), 1);
-  const bars = rows
-    .map((r, i) => {
-      const y = top + rowH * (i + 0.5);
-      const len = r.value ? Math.max(4, (r.value / max) * track) : 0;
-      const bar = len
-        ? `\n<rect class="fill" x="${x}" y="${(y - 4).toFixed(1)}" width="${len.toFixed(1)}" height="8" rx="4" fill="${r.color}"/>`
-        : "";
-      return `<text x="${pad}" y="${(y + 4.5).toFixed(1)}" font-family="${SANS}" font-size="13" fill="${t.soft}">${esc(r.label)}</text>
-<rect x="${x}" y="${(y - 4).toFixed(1)}" width="${track}" height="8" rx="4" fill="${t.line}" fill-opacity=".5"/>${bar}
-<text x="${w - pad}" y="${(y + 4.5).toFixed(1)}" text-anchor="end" font-family="${MONO}" font-size="13" font-weight="700" fill="${t.ink}">${r.value}</text>`;
-    })
-    .join("\n");
-  const style = `.fill{transform-origin:${x}px 0;animation:grow 1.1s cubic-bezier(.2,.7,.2,1) .2s backwards}
-@keyframes grow{from{transform:scaleX(0)}to{transform:none}}
-@media (prefers-reduced-motion:reduce){.fill{animation:none}}`;
-  const body = `<rect x=".5" y=".5" width="${w - 1}" height="${h - 1}" rx="12" fill="${t.bg}" stroke="${t.edge}"/>
-<text x="${pad}" y="33" font-family="${MONO}" font-size="11" font-weight="700" letter-spacing="1.2" fill="${t.mute}">${esc(heading)}</text>
-<text x="${w - pad}" y="33" text-anchor="end" font-family="${MONO}" font-size="11" fill="${t.mute}">${esc(note)}</text>
-${bars}`;
-  return svg(w, h, `${heading}: ${rows.map((r) => `${r.label} ${r.value}`).join(", ")}`, style, body);
-}
-
-export function picture(name, alt, width) {
-  return `<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/${name}-dark.svg"><img src="./assets/${name}-light.svg" width="${width}" alt="${esc(alt)}"></picture>`;
 }

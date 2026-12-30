@@ -8,10 +8,9 @@
 ### Statistics
 
 <!-- stats:start -->
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-sources-dark.svg"><img src="./assets/stats-sources-light.svg" width="49%" alt="160 solutions by source: Codeforces 74, BOJ 38, Olympiads 17, VNOJ 13, SPOJ 5, ICPC 4, GCJ 3, Kattis 3, Free Contest 2, CSES 1"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-tiers-dark.svg"><img src="./assets/stats-tiers-light.svg" width="49%" alt="32 rated problems by difficulty: Bronze 3, Silver 6, Gold 8, Platinum 15, Diamond 0, Ruby 0"></picture>
-</p>
+<img src="./assets/stats-sources.svg" alt="160 solutions by source: Codeforces 74, BOJ 38, Olympiads 17, VNOJ 13, SPOJ 5, ICPC 4, GCJ 3, Kattis 3, Free Contest 2, CSES 1" width="720">
+
+<img src="./assets/stats-tiers.svg" alt="32 rated problems by difficulty: Bronze 3, Silver 6, Gold 8, Platinum 15, Diamond 0, Ruby 0" width="720">
 <!-- stats:end -->
 
 ### Latest problems

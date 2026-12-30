@@ -6,12 +6,24 @@ import { readFileSync, writeFileSync, readdirSync, statSync, mkdirSync, existsSy
 import { join, dirname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
 import { execSync } from "node:child_process";
-import { THEMES, esc, picture, renderBanner, renderBars } from "./readme-cards.mjs";
+import { THEMES, esc, renderBanner } from "./readme-cards.mjs";
+import { TIERS, renderSources, renderTiers } from "./stats-charts.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ASSETS = join(ROOT, "assets");
 
-const SOURCES = ["Codeforces", "BOJ", "Olympiads", "VNOJ", "SPOJ", "ICPC", "GCJ", "Kattis", "Free Contest", "CSES"];
+const SOURCE_META = [
+  ["Codeforces", "#5b8def"],
+  ["BOJ", "#ef6f6c"],
+  ["Olympiads", "#f2b134"],
+  ["VNOJ", "#4cb944"],
+  ["SPOJ", "#9b5de5"],
+  ["ICPC", "#00bbf9"],
+  ["GCJ", "#f15bb5"],
+  ["Kattis", "#22d3ee"],
+  ["Free Contest", "#fb923c"],
+  ["CSES", "#a3a3a3"],
+];
 
 // Folders that map 1:1 to a source.
 const FOLDER_SOURCE = {
@@ -36,15 +48,6 @@ const LINK_SOURCE = [
   [/open\.kattis\.com/i, "Kattis"],
 ];
 const MIXED_FALLBACK = "Codeforces"; // gym/ defaults to Codeforces Gym
-
-const TIERS = [
-  ["bronze", "Bronze"],
-  ["silver", "Silver"],
-  ["gold", "Gold"],
-  ["plat", "Platinum"],
-  ["dia", "Diamond"],
-  ["ruby", "Ruby"],
-];
 
 const SKIP_DIRS = new Set([".git", ".gitnexus", ".serena", ".vscode", "node_modules", "boj-icon", "assets"]);
 
@@ -216,7 +219,7 @@ function renderLatest(items) {
 }
 
 // --- Main --------------------------------------------------------------------
-const counts = new Map(SOURCES.map((label) => [label, 0]));
+const counts = new Map(SOURCE_META.map(([label]) => [label, 0]));
 const add = (label, n) => counts.set(label, (counts.get(label) || 0) + n);
 
 // Folders that map 1:1 to a source.
@@ -248,7 +251,7 @@ for (const folder of MIXED_FOLDERS) {
   }
 }
 
-const sourceRows = SOURCES.map((label) => ({ label, value: counts.get(label) || 0 }))
+const sourceRows = SOURCE_META.map(([label, color]) => ({ label, color, value: counts.get(label) || 0 }))
   .filter((r) => r.value > 0)
   .sort((a, b) => b.value - a.value);
 const tierCounts = tallyTiers();
@@ -266,21 +269,10 @@ const bannerStats = [
 
 mkdirSync(ASSETS, { recursive: true });
 for (const [theme, t] of Object.entries(THEMES)) {
-  const cards = {
-    banner: renderBanner(t, bannerStats),
-    "stats-sources": renderBars(t, {
-      heading: "BY SOURCE",
-      note: `${totalProblems} solutions`,
-      rows: sourceRows.map((r) => ({ ...r, color: t.blue })),
-    }),
-    "stats-tiers": renderBars(t, {
-      heading: "BY DIFFICULTY",
-      note: `${totalRated} rated · solved.ac scale`,
-      rows: TIERS.map(([key, label]) => ({ label, value: tierCounts[key], color: t.tiers[key] })),
-    }),
-  };
-  for (const [name, content] of Object.entries(cards)) writeFileSync(join(ASSETS, `${name}-${theme}.svg`), content);
+  writeFileSync(join(ASSETS, `banner-${theme}.svg`), renderBanner(t, bannerStats));
 }
+writeFileSync(join(ASSETS, "stats-sources.svg"), renderSources(sourceRows));
+writeFileSync(join(ASSETS, "stats-tiers.svg"), renderTiers(tierCounts));
 
 function fillBlock(text, name, content) {
   const block = new RegExp(`<!-- ${name}:start -->[\\s\\S]*?<!-- ${name}:end -->`);
@@ -292,11 +284,11 @@ function fillBlock(text, name, content) {
 }
 
 const listed = (rows) => rows.map((r) => `${r.label} ${r.value}`).join(", ");
+const ratedRows = TIERS.map(([key, label]) => ({ label, value: tierCounts[key] }));
 const statsBlock = [
-  "<p>",
-  `  ${picture("stats-sources", `${totalProblems} solutions by source: ${listed(sourceRows)}`, "49%")}`,
-  `  ${picture("stats-tiers", `${totalRated} rated problems by difficulty: ${listed(TIERS.map(([k, label]) => ({ label, value: tierCounts[k] })))}`, "49%")}`,
-  "</p>",
+  `<img src="./assets/stats-sources.svg" alt="${totalProblems} solutions by source: ${listed(sourceRows)}" width="720">`,
+  "",
+  `<img src="./assets/stats-tiers.svg" alt="${totalRated} rated problems by difficulty: ${listed(ratedRows)}" width="720">`,
 ].join("\n");
 
 const readmePath = join(ROOT, "README.md");
@@ -312,5 +304,5 @@ if (existsSync(readmePath)) {
 }
 
 console.log(`Sources: ${listed(sourceRows)}`);
-console.log(`Tiers:   ${TIERS.map(([k, l]) => `${l} ${tierCounts[k]}`).join(", ")}`);
+console.log(`Tiers:   ${listed(ratedRows)}`);
 console.log(`Totals:  ${totalProblems} solutions, ${totalRated} rated, ${editorials} editorials, ${modules} modules`);
