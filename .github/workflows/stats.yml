@@ -1,6 +1,6 @@
 name: Update stats charts
 
-# Regenerates assets/stats-*.svg (and the README summary line) from the repo
+# Regenerates assets/stats-*.svg (and the generated README blocks) from the repo
 # whenever solutions or problem READMEs change, then commits the result.
 
 on:
@@ -24,6 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # latest problems are dated from git history
 
       - uses: actions/setup-node@v4
         with:
